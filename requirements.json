@@ -1,0 +1,43 @@
+{
+  "project_type": "graphic_design",
+  "modules": [
+    "design_tools",
+    "color_palettes",
+    "image_editing",
+    "vector_graphics"
+  ],
+  "pages": [
+    "home",
+    "design_studio",
+    "image_gallery",
+    "vector_editor",
+    "color_picker",
+    "login",
+    "register",
+    "profile",
+    "admin_dashboard"
+  ],
+  "permissions": {
+    "guest": [
+      "home",
+      "image_gallery",
+      "color_picker",
+      "login",
+      "register"
+    ],
+    "user": [
+      "home",
+      "design_studio",
+      "image_gallery",
+      "vector_editor",
+      "color_picker",
+      "profile"
+    ],
+    "admin": [
+      "admin_dashboard",
+      "design_studio_manage",
+      "image_gallery_manage",
+      "users_manage"
+    ]
+  }
+}
